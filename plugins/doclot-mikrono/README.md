@@ -1,5 +1,7 @@
-# Mikrono — DOCLOT.BE
+# Mikrono Integration — DOCLOT.BE
 
-Projet d’intégration Mikrono pour WordPress.
+Version 1.1.0 — GPL-2.0-or-later.
 
-Statut : dossier initialisé, code source original à importer. Version et documentation technique à confirmer après import.
+Code source et documentation originale dans `mikrono-integration/`. Compresser ce sous-dossier pour installation WordPress. Identifiant vide par défaut. Shortcode `[mikrono_agenda]`.
+
+Update URI personnalisé ajouté lors de l’import ; aucune mise à jour automatique configurée. Test fonctionnel à confirmer.
