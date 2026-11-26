@@ -3,7 +3,7 @@
  * Plugin Name: Redirection
  * Description: Redirige automatiquement les visiteurs vers une URL configurable après un délai défini en secondes.
  * Version: 1.0.1
- * Update URI: https://doclot.be/plugins/doclot-redirection/
+ * Update URI: https://github.com/alexisdoclot/doclot-wordpress
  * Author: DOCLOT.BE
  * Author URI: https://doclot.be
  * Text Domain: doclot-redirection
